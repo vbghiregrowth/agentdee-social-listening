@@ -1,0 +1,31 @@
+# AgentDee Social Listening
+
+> Give your AI agent eyes to see Twitter/X, Reddit, Instagram, and YouTube. AgentDee Social Listening installs, routes, and health-checks upstream tools for these platforms plus zero-config web reading (Jina Reader), RSS, and Exa search. Self-hosted — your login sessions and cookies stay on your own machine. One install, zero API fees.
+
+## Quick Start
+
+- [Installation Guide](https://github.com/vbghiregrowth/agentdee-social-listening/blob/main/docs/install.md): Step-by-step setup instructions for AI agents
+- [README](https://github.com/vbghiregrowth/agentdee-social-listening/blob/main/README.md): Full documentation
+
+## Core Commands
+
+- [CLI Usage](https://github.com/vbghiregrowth/agentdee-social-listening/blob/main/docs/install.md): `agentdee doctor --json` shows the active backend; agents then call upstream tools directly (`opencli`, `twitter`, `yt-dlp`, `mcporter`, etc.).
+
+## Key Features
+
+- Read any URL: tweets, Reddit posts, Instagram profiles/posts, YouTube videos (transcripts), articles, RSS feeds
+- Search/discover across platforms: Twitter/X, Reddit, Instagram, YouTube, Web (via Exa)
+- Self-diagnosis: `agentdee doctor` checks what works and what needs setup
+- Auto-installs dependencies: `agentdee install --env=auto`
+- Browser-session / cookie auth for platforms that require login (Twitter, Reddit, Instagram) — credentials never leave your machine
+- Proxy support for platforms that block server IPs (Reddit, Twitter)
+- Zero API fees: all backends are free and open-source (OpenCLI, twitter-cli, rdt-cli, yt-dlp, Jina Reader, mcporter/Exa, etc.)
+
+## Troubleshooting
+
+- [Troubleshooting Guide](https://github.com/vbghiregrowth/agentdee-social-listening/blob/main/docs/troubleshooting.md): Common issues and solutions
+
+## Optional
+
+- [SKILL.md](https://github.com/vbghiregrowth/agentdee-social-listening/blob/main/agentdee/skill/SKILL.md): Integration guide for AI agent frameworks (OpenClaw, Claude Code, etc.)
+- [PyPI Package](https://pypi.org/project/agentdee-social-listening/): `pip install agentdee-social-listening`
