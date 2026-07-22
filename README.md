@@ -247,6 +247,19 @@ Backend tools this project routes to: [OpenCLI](https://github.com/jackwener/ope
 
 Bug reports and feature requests: [GitHub Issues](https://github.com/vbghiregrowth/agentdee-social-listening/issues).
 
+---
+
+## Made by AgentDee
+
+This tool is free, always will be, and there's no catch — no email required, no telemetry, nothing phoning home. We built it because we needed it ourselves and figured other teams doing social listening would too.
+
+[AgentDee](https://hiregrowth.ai) is an AI-native performance marketing agency. If you're trying to turn "what are people saying about us online" into an actual growth motion — not just a dashboard — that's the kind of work we do.
+
+- 🌐 **Site:** [hiregrowth.ai](https://hiregrowth.ai)
+- ✉️ **Email:** [hello@hiregrowth.ai](mailto:hello@hiregrowth.ai)
+- 💼 **LinkedIn:** [AgentDee](https://www.linkedin.com/company/hiregrowth)
+- 🐛 **Tool bugs/features:** [GitHub Issues](https://github.com/vbghiregrowth/agentdee-social-listening/issues) (please don't email us bug reports — issues get tracked, emails get lost)
+
 ## License
 
 [MIT](LICENSE)
