@@ -263,3 +263,11 @@ This tool is free, always will be, and there's no catch — no email required, n
 ## License
 
 [MIT](LICENSE)
+
+## Related tools by AgentDee
+
+- [SEO Lite Checker](https://github.com/vbghiregrowth/seo-lite-checker): Free SEO and AI search (AEO/GEO) audit, 16 fixes per site
+- [AI Visibility Check](https://github.com/vbghiregrowth/ai-visibility-check): Does ChatGPT, Gemini or Claude recommend a business? Branded PDF report
+- [LLM Analytics Dashboard](https://github.com/vbghiregrowth/llm-analytics-dashboard): Traffic from ChatGPT, Claude, Perplexity and more, from GA4 and Search Console
+
+Built by [AgentDee](https://agentdee.ai).
